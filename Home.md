@@ -6,4 +6,5 @@ A game made by the EOU CS 344 Spring 2015 class.
 - Description and Information coming Soon™
 
 ### Development
-- Inheritance, organization, and coding guidelines coming Soon™
+
+[Class Heirarchy](https://github.com/EOUCS344Sp15/ReleaseTheKraken/wiki/Class-Hierarchy)
